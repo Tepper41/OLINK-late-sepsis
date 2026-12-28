@@ -36,7 +36,7 @@ $$
 \mathbf{Y}_{i} = b_{i}\mathbf{1} + s_{1i}\mathbf{X}_{1} + s_{2i}\mathbf{X}_{2} + s_{3i}\mathbf{X}_{3}
 $$
 
-Here, $\mathbf{Y}_{i}$ is the standardised proteomics profile of sample *i*, $\mathbf{X}_{k}$ is the vector of protein coordinates in the *k*th PCA dimension, and $b_{i}$ is a sample-specific intercept. The fitted coefficients $s_{1i}$, $s_{2i}$ and $s_{3i}$ define the sample’s S1, S2 and S3 scores, respectively.
+Here, $`\mathbf{Y}_{i}`$ is the standardised proteomics profile of sample *i*, $`\mathbf{X}_{k}`$ is the vector of protein coordinates in the *k*th PCA dimension, and $`b_{i}`$ is a sample-specific intercept. The fitted coefficients $`s_{1i}`$, $`s_{2i}`$ and $`s_{3i}`$ define the sample’s S1, S2 and S3 scores, respectively.
 
 ### Output
 
